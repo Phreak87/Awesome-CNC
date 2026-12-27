@@ -116,6 +116,7 @@ Anwendung          | Beschreibung                            
 ------------------ | -------------------------------------------- | -------------
 **LaserGRBL**      |                                              | WIN+OSS
 Inkscape           | Jtech Laser-Plugin erforderlich              | WIN+OSS
+[PhotoToLaser](https://www.phototolaser.com) | Browser-Tool zur Fotovorbereitung für Lasergravur (1-Bit Jarvis, Schiefer-Invertierung & 16-Bit 3D-Tiefenkarten, lokal im Browser) | WEB+FREE
 														
 ### PCB			
 Anwendung          | Beschreibung                                  | Eigenschaften
